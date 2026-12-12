@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model weights
+# model.safetensors is ~409 MB, above GitHub's 100 MB per-file limit.
+# Re-generate it with train_bert_gpu.py, or track it with Git LFS instead.
+bert_sentiment/*.safetensors
+bert_sentiment/*.bin
+
+# Generated outputs
+Test_DataSet_Predictions.csv
+outputs/
+*.png
+
+# Logs / temp
+*.tmp
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db

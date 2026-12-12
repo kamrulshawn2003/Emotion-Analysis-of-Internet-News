@@ -1,0 +1,6 @@
+# Normalize line endings
+* text=auto
+
+*.docx binary
+*.safetensors binary
+*.bin binary

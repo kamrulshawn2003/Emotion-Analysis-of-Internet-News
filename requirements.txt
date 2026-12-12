@@ -1,0 +1,11 @@
+# Core BERT pipeline + demo
+torch>=2.0
+transformers>=4.30
+gradio>=4.0
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+jieba>=0.42
+
+# Needed only for the TextCNN baseline in code.ipynb
+# tensorflow>=2.10
