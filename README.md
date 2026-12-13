@@ -1,6 +1,6 @@
 # Emotion Analysis of Internet News
 
-Chinese news sentiment classification into **正面 Positive / 中性 Neutral / 负面 Negative**, built for the *Big Data Thinking & Technology* course project at Beijing Institute of Technology. Two models are included:
+Chinese news sentiment classification into **正面 Positive / 中性 Neutral / 负面 Negative**. Two models are included:
 
 - A **TextCNN baseline** in TensorFlow/Keras with jieba segmentation and 5-fold cross-validation (`code.ipynb`).
 - A **fine-tuned `hfl/chinese-bert-wwm-ext`** classifier in PyTorch/Transformers, plus a **Gradio demo** for live prediction.
@@ -42,7 +42,8 @@ The TextCNN baseline prints its own 5-fold average accuracy and macro-F1 when ru
 ├── bert_sentiment/          # Saved checkpoint (config + tokenizer; weights excluded)
 ├── Train_DataSet.csv
 ├── Train_DataSet_Label.csv
-└── Test_DataSet.csv
+├── Test_DataSet.csv
+└── LICENSE
 ```
 
 ## Setup
@@ -77,8 +78,15 @@ python app.py
 
 `bert_sentiment/model.safetensors` (~409 MB) is **not** committed, because it exceeds GitHub's 100 MB per-file limit. To use `app.py` or `eval_bert.py`, either:
 
-1. Run `python train_bert_gpu.py` to regenerate the checkpoint (it writes into `bert_sentiment/`), or
-2. Track the weights with Git LFS:
+1. **Download the released checkpoint** from [Releases](https://github.com/kamrulshawn2003/Emotion-Analysis-of-Internet-News/releases/latest) and drop `model.safetensors` into `bert_sentiment/`:
+
+   ```bash
+   curl -L -o bert_sentiment/model.safetensors \
+     https://github.com/kamrulshawn2003/Emotion-Analysis-of-Internet-News/releases/latest/download/model.safetensors
+   ```
+
+2. Run `python train_bert_gpu.py` to regenerate the checkpoint (it writes into `bert_sentiment/`), or
+3. Track the weights with Git LFS:
 
    ```bash
    git lfs install
@@ -87,6 +95,10 @@ python app.py
    ```
 
 The checkpoint's `config.json`, `tokenizer.json`, and `tokenizer_config.json` are kept in the repo so the architecture and tokenizer are visible.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Notes
 
