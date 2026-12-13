@@ -1,4 +1,4 @@
-# News Sentiment Classification (Chinese, 3-way)
+# Emotion Analysis of Internet News
 
 Chinese news sentiment classification into **正面 Positive / 中性 Neutral / 负面 Negative**, built for the *Big Data Thinking & Technology* course project. Two models are included:
 
