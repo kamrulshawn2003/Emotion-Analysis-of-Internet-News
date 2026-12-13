@@ -1,6 +1,6 @@
 # Emotion Analysis of Internet News
 
-Chinese news sentiment classification into **正面 Positive / 中性 Neutral / 负面 Negative**, built for the *Big Data Thinking & Technology* course project. Two models are included:
+Chinese news sentiment classification into **正面 Positive / 中性 Neutral / 负面 Negative**, built for the *Big Data Thinking & Technology* course project at Beijing Institute of Technology. Two models are included:
 
 - A **TextCNN baseline** in TensorFlow/Keras with jieba segmentation and 5-fold cross-validation (`code.ipynb`).
 - A **fine-tuned `hfl/chinese-bert-wwm-ext`** classifier in PyTorch/Transformers, plus a **Gradio demo** for live prediction.
@@ -42,8 +42,7 @@ The TextCNN baseline prints its own 5-fold average accuracy and macro-F1 when ru
 ├── bert_sentiment/          # Saved checkpoint (config + tokenizer; weights excluded)
 ├── Train_DataSet.csv
 ├── Train_DataSet_Label.csv
-├── Test_DataSet.csv
-└── *.docx                   # Course reports (learning notes, study & practice reports)
+└── Test_DataSet.csv
 ```
 
 ## Setup
@@ -92,4 +91,3 @@ The checkpoint's `config.json`, `tokenizer.json`, and `tokenizer_config.json` ar
 ## Notes
 
 - `app.py` sets `NO_PROXY=localhost` so Gradio's startup health check isn't broken by a system/VPN proxy, and launches with `share=False` (the public tunnel binary is blocked on some networks).
-- The `.docx` files are the accompanying course reports and contain the author's personal details — remove them before publishing if you prefer a code-only repository.

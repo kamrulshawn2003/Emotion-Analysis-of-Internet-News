@@ -18,7 +18,10 @@ Test_DataSet_Predictions.csv
 outputs/
 *.png
 
-# Logs / temp
+# Course reports (contain personal details, kept local only)
+*.docx
+
+# Temp
 *.tmp
 ~$*
 
